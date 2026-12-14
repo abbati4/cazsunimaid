@@ -8,6 +8,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" sizes="32x32" href="{{ asset('images/favicon-32.png') }}">
+    <link rel="apple-touch-icon" href="{{ asset('images/favicon-180.png') }}">
     <link rel="stylesheet" href="{{ asset('css/cazs.css') }}">
 </head>
 <body>
@@ -25,7 +27,7 @@
     <header class="site-header">
         <div class="container header-inner">
             <a href="{{ route('home') }}" class="brand">
-                <span class="brand-mark">CAZS</span>
+                <img src="{{ asset('images/logo.png') }}" alt="University of Maiduguri crest" class="brand-logo">
                 <span class="brand-text">
                     <strong>Centre for Arid Zone Studies</strong>
                     <small>TETFund Centre of Excellence · University of Maiduguri</small>
@@ -53,7 +55,7 @@
         <div class="container footer-grid">
             <div>
                 <div class="brand footer-brand">
-                    <span class="brand-mark">CAZS</span>
+                    <img src="{{ asset('images/logo.png') }}" alt="University of Maiduguri crest" class="brand-logo">
                     <span class="brand-text">
                         <strong>Centre for Arid Zone Studies</strong>
                         <small>TETFund Centre of Excellence</small>
